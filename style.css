@@ -1,0 +1,272 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8ff;
+    color: #17233f;
+    line-height: 1.6;
+}
+
+header {
+    background: #101d3a;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #63a9ff;
+}
+
+.hero {
+    min-height: 480px;
+    padding: 100px 20px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, #10244d, #1265c9);
+}
+
+.etiqueta {
+    display: inline-block;
+    background: #dceaff;
+    color: #1455a5;
+    padding: 7px 15px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero .etiqueta {
+    background: #ffffff20;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 48px;
+    max-width: 750px;
+    margin: 0 auto 20px;
+    line-height: 1.2;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    color: #dce8ff;
+}
+
+.botao {
+    display: inline-block;
+    background: #ffffff;
+    color: #1455a5;
+    padding: 15px 30px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.botao:hover {
+    transform: translateY(-3px);
+    background: #e6efff;
+}
+
+.versao {
+    display: block;
+    margin-top: 20px;
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+.secao,
+.manual {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.secao h2,
+.manual h2,
+.download h2 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    color: #71809a;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px #15284d0c;
+}
+
+.icone {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #71809a;
+    font-size: 14px;
+}
+
+.manual {
+    background: white;
+}
+
+.manual .subtitulo {
+    margin-bottom: 45px;
+}
+
+.passo {
+    max-width: 750px;
+    margin: 15px auto;
+    padding: 22px;
+    background: #f5f8ff;
+    border: 1px solid #e4ebf7;
+    border-radius: 12px;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    text-align: left;
+}
+
+.numero {
+    background: #1768cf;
+    color: white;
+    min-width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.passo h3 {
+    margin-bottom: 5px;
+}
+
+.passo p {
+    color: #71809a;
+    font-size: 14px;
+}
+
+.aviso {
+    max-width: 750px;
+    margin: 30px auto 0;
+    padding: 25px;
+    background: #eaf3ff;
+    border-left: 5px solid #1768cf;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.aviso p {
+    margin-top: 8px;
+    color: #536681;
+}
+
+.download {
+    padding: 85px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #10244d, #1265c9);
+    color: white;
+}
+
+.download p {
+    color: #dce8ff;
+    margin: 15px 0 25px;
+}
+
+.download-botao {
+    background: white;
+}
+
+footer {
+    background: #101d3a;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer p {
+    font-size: 13px;
+    color: #aab9d4;
+    margin-top: 8px;
+}
+
+@media (max-width: 700px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .secao h2,
+    .manual h2,
+    .download h2 {
+        font-size: 28px;
+    }
+
+    .passo {
+        padding: 18px;
+    }
+}
+
